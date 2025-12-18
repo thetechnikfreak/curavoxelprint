@@ -30,7 +30,7 @@ A Cura slicer plugin that enables direct WiFi printing to Voxelab 3D printers wi
 git clone https://github.com/yourusername/VoxePrint.git
 ```
 
-Then copy the `CuraPlugin/VoxePrint` folder to your Cura plugins directory.
+Then copy the `VoxePrint` folder to your Cura plugins directory.
 
 ## Configuration
 
