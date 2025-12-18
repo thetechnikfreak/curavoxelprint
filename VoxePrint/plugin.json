@@ -1,0 +1,7 @@
+{
+    "name": "VoxePrint",
+    "author": "VoxePrint",
+    "version": "1.0.0",
+    "description": "Send G-code directly to Voxelab printers over WiFi",
+    "api": 8
+}
